@@ -5,7 +5,7 @@ import Explanation from "./pages/Explanation";
 import PageNot from "./pages/PageNot";
 import Layout from "./components/Layout";
 
-// Explanations are written in Explanation.jsx file...
+// Explanations are written in ./page/Explanation.jsx file...
 
 const App = () => {
   return (
